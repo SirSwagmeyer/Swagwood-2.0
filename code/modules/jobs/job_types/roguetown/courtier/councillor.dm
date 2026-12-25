@@ -13,7 +13,7 @@
 	whitelist_req = FALSE
 	outfit = /datum/outfit/job/roguetown/councillor
 	advclass_cat_rolls = list(CTAG_COUNCILLOR = 2)
-
+	virtue_restrictions = list(/datum/virtue/utility/blacksmith, /datum/virtue/utility/artificer)
 	give_bank_account = 40
 	noble_income = 20
 	min_pq = 1 //Probably a bad idea to have a complete newbie advising the monarch
